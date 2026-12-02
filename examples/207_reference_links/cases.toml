@@ -249,13 +249,24 @@ stderr_contains = ["E638", "../notes/new.md"]
 stderr_not_contains = ["E636"]
 
 [[cases]]
-name = "a selected build checks its selected home"
+name = "a selected build skips E638 because other homes are not compiled"
+status = "active"
+kind = "cli_contract"
+project = "project"
+args = ["build", "Team"]
+expected_exit = 0
+stderr_not_contains = ["E638"]
+
+[[cases]]
+name = "a selected build still reports E636 for a dead link"
 status = "active"
 kind = "cli_contract"
 project = "project"
 args = ["build", "Team"]
 expected_exit = 1
-stderr_contains = ["E638"]
+edit = { "prompts/AGENTS.prompt" = "team Team: \"Team\"\n    home: \"team\"\n    role: \"Read [missing](../notes/missing.md).\"\n" }
+stderr_contains = ["E636"]
+stderr_not_contains = ["E638"]
 
 [[cases]]
 name = "invalid raw_links \"bad\""
