@@ -157,7 +157,9 @@ with `*`, such as `*-record.md`, matches every file whose name ends with the
 rest, in any folder. The rest can't start with `.`, so `*.md` is refused.
 Folder entries cover files inside them. Other globs and negation are not
 allowed. An entry that no compiled
-link uses is `W310`, so a list that outlives its links gets noticed. The check
+link uses is `W310`, so a list that outlives its links gets noticed. Both `E638`
+and `W310` run only on whole builds because a selected build does not compile
+other homes; selected builds still report dead links (`E636`). The check
 trusts these names: a guide in `research/`
 passes too. Omit `raw_links` or set it to `"off"` to skip this check.
 

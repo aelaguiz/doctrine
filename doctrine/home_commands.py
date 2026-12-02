@@ -116,7 +116,7 @@ def check_homes(target, session, selectors):
         live = checkout[0] / resolved.relative_to(checkout[1]) if checkout else resolved
         if not resolved.exists() and resolved not in built and resolved not in revision_files and not live.exists():
             dead_links.append(f"{name} points at {dest}, which does not exist.")
-        elif mode == "error" and resolved.suffix == ".md" and not resolved.is_dir() and not live.is_dir():
+        elif mode == "error" and whole and resolved.suffix == ".md" and not resolved.is_dir() and not live.is_dir():
             matched = {entry for entry in references if matches(entry, resolved.relative_to(root))}
             if resolved not in built:
                 used_references.update(matched)
