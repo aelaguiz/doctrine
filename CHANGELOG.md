@@ -8,6 +8,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## v6.1.3 - 2026-12-02
+
+Release kind: Non-breaking
+Release channel: stable
+Release version: v6.1.3
+Language version: unchanged (still 6.0)
+Affected surfaces: `doctrine build <selector>` and `doctrine check <selector>` no longer fail with `E638` on valid links to files compiled by other homes; `E638` now runs only on whole builds, matching `W310`. Selected builds still check dead links (`E636`). Emitted skill-package receipts record `package_version` 6.1.3.
+Who must act: no one.
+Who does not need to act: every project; whole builds and checks behave the same as on 6.1.2.
+Upgrade steps: none required. To pick it up, move a pinned dependency to `doctrine-agents==6.1.3`.
+Verification: `uv run --locked python -m unittest tests.test_release_flow tests.test_package_release && make verify-package`
+Support-surface version changes: package metadata 6.1.2 -> 6.1.3; distribution name `doctrine-agents` unchanged; Doctrine language unchanged at 6.0.
+
+### Selected-build raw link check
+
+- Restricted `E638` (`Raw guidance link`) to whole builds (`whole=True`) in `doctrine/home_commands.py` (#186). A selected build only compiles its selected homes, so checking `E638` there rejected valid links to files built elsewhere in the project.
+- Selected builds keep `E636` dead-link checking, and whole builds continue enforcing both `E638` and `W310`.
+
 ## v6.1.2 - 2026-11-24
 
 Release kind: Non-breaking
