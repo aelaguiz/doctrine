@@ -533,6 +533,24 @@ or merged."""
   `per_gate_checks` for the typed-gate vocabulary."""
                 "Cross-link: `agent-linter` finding `AL925`."
 
+        section opt_in_allow_list_scope: "P14. Over-Defined Opt-In Scope Allow-Lists"
+            """Role or workflow prose defines ownership through a narrow opt-in list
+of allowed screens, verbs, edits, or fix cases instead of stating what
+the job is. It looks tidy on paper, yet turns an owner into a
+permission-seeker that files approval cards for its own job and leaves
+anything outside the list unowned."""
+
+            bullets items:
+                """Trigger: prose restricts direct action to an itemized allow-list of
+  verbs, surfaces, or fix types, or invents human approval gates on
+  ordinary in-scope work."""
+                """Fix: state what the job is so the owner acts opt-out inside it and
+  stops if a human flags a problem. Keep opt-in approval only for real
+  hard limits (prices, paid tiers, unbudgeted spend, external mailbox
+  emails, irreversible removals, or explicit human holds), and mark any
+  concrete examples as non-exhaustive."""
+                "Cross-link: `agent-linter` finding `AL560`."
+
     section split_file: "When To Split A File"
         """The AGENTS.md rule: if a functional code file grows past about 500 lines,
 split it unless there is a clear reason to keep it whole.

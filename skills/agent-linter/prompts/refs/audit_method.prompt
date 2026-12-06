@@ -96,11 +96,13 @@ pretending one file is enough."""
             "Does a review's `checks:` block collapse a multi-gate contract to `contract.passes`, or does it write one `accept` or `reject` line per declared gate slot?"
             "Does a bare `skill` imported across several agents carry `use_when:` prose that names host-owned document or final-output slots, and is it missing a `host_contract:` + `bind:` coupling?"
             "Does role prose enumerate allowed or forbidden verbs (`may call ...`, `may not call ...`, `is permitted to invoke ... via Bash`) where a typed skill scope already owns the verb set?"
+            "Does role or workflow prose define ownership through a narrow opt-in list of allowed screens, verbs, fixes, or approval gates instead of stating what the job is (opt-out) beside real hard limits?"
 
     section garry_aligned_rules: "Garry-Aligned Rules"
         "Use these rules when the signal is real:"
         bullets rules:
             "Keep the harness thin. The prompt should teach judgment, not recreate tooling."
+            "Define what the job is (opt-out). Do not fence an owner inside a narrow opt-in allow-list of allowed work."
             "Help the harness load the right context at the right time instead of stuffing more doctrine into always-on text."
             "Keep the skill fat. Reusable process belongs in the skill."
             "Add local prompt text only when it earns reusable leverage, clearer loading, or stronger exact truth."
