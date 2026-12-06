@@ -548,17 +548,17 @@ Evidence:
 
 Why it matters: Narrow allow-lists freeze ownership at the few cases the author pictured. Every real improvement or defect outside the list either stalls behind an approval card or gets dropped.
 
-Smallest credible fix: State what the job is so the owner acts opt-out inside it, and keep only real hard limits on the approval list.
+Smallest credible fix: State what the job is so the owner acts opt-out inside it, and keep standing human boundaries and earned safeguards intact without agent-invented fences.
 
 Fix steps:
 - Replace the verb-and-surface allow-list with a plain statement of the job owned opt-out
 - Replace the four-case defect whitelist with shipping clear defects straight to users
-- Keep only pricing, unbudgeted spend, irreversible removals, and explicit human holds on the approval list
+- Point to the team's standing human-boundaries guide, explicit human holds, and earned engineering or design safeguards instead of inventing fences
 
 Shared owner: none.
 
 Suggested rewrite:
-You own the new-user onboarding journey end to end. Ship fixes, tests, copy, layout, and flow changes on your own, report what moved, and stop if a human flags an issue. Ask for human approval only on prices, paid plan terms, unbudgeted spend, or removing live user features.
+You own the new-user onboarding journey end to end. Ship fixes, tests, copy, layout, and flow changes on your own and record what moved where the work lives; the human owner stops what they have an issue with. Our standing human-boundaries guide, explicit human holds, and earned code or design safeguards stay opt-in.
 """
             "Bad:"
             code:

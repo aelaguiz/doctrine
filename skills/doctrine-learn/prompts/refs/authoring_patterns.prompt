@@ -545,10 +545,11 @@ anything outside the list unowned."""
   verbs, surfaces, or fix types, or invents human approval gates on
   ordinary in-scope work."""
                 """Fix: state what the job is so the owner acts opt-out inside it and
-  stops if a human flags a problem. Keep opt-in approval only for real
-  hard limits (prices, paid tiers, unbudgeted spend, external mailbox
-  emails, irreversible removals, or explicit human holds), and mark any
-  concrete examples as non-exhaustive."""
+  records what moved where the work lives; a human stops what they have
+  an issue with. Keep opt-in approval for standing human boundaries
+  (such as unbudgeted spend, speaking in a person's name, irreversible
+  removals, or explicit human holds) and earned engineering or design
+  safeguards, and mark any concrete examples as non-exhaustive."""
                 "Cross-link: `agent-linter` finding `AL560`."
 
     section split_file: "When To Split A File"
